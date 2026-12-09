@@ -25,7 +25,7 @@ weight: 10
 
 ## Event Overview
 
-It's our Minecraft LAN party! We'll be mad dashing through survival mode and attempting to beat the game together — from punching our first tree to taking on the Ender Dragon. Whether you've run this a hundred times or you're brand new to the Nether, there's a job for everyone on the team.
+It's our Minecraft LAN party! We'll be mad dashing through survival mode and attempting to beat the game together, from punching our first tree to taking on the Ender Dragon. Whether you've run this a hundred times or you're brand new to the Nether, there's a job for everyone on the team.
 
 Pizza, soda, and some light snacks are provided. So come on out and have some fun!
 
@@ -33,7 +33,7 @@ See the map below for directions to the event location.
 
 ## Preparation Checklist
 
-Bring a device with **Minecraft Java Edition or Bedrock Edition** installed. Please install and launch the game at least once before arriving so updates finish downloading at home instead of eating into your playtime on our network.
+Bring a device with **Minecraft Java Edition or Bedrock Edition** installed. Please install and launch the game at least once before arriving so updates finish downloading at home. We'll be playing on the college's network, so this will maximize your playtime and help avoid any potential network-related issues.
 
 ## Connect With Us
 
